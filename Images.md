@@ -1,1 +1,1 @@
-![Sample](https://github.com/EX-EXE/WindowsScreenCapture/assets/114784289/7ab9b13f-55b0-431f-95ee-e5fb41823d0d)
+![Sample](https://github.com/EX-EXE/WindowsScreenCapture/assets/114784289/f87d27c3-f03c-4546-ac8e-c281d209a349)
